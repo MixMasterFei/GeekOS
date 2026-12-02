@@ -1,8 +1,38 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-01T01:56:03.241Z",
+  "checkedAt": "2026-12-02T02:17:53.538Z",
   "launchUtc": "2026-11-04T23:00:00Z",
   "news": [
+    {
+      "id": "24317679",
+      "title": "Midnight: Echoes of the Worldcore is Now Live",
+      "summary": "Azeroth’s history is waiting beneath the Coreway. Return to Dornogal, face the Storyteller’s macabre tales in Talebound, and join Li Li Stormstout for a Lorewalk through the stories that shaped Azeroth.",
+      "url": "https://worldofwarcraft.blizzard.com/en-us/news/24317679",
+      "publishedAt": "2026-12-02T00:55:00.000Z",
+      "header": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/19/19VD24MDMIFP1796162493041.png",
+      "thumb": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/6q/6Q9UQ4KY8SEV1796162463361.png",
+      "forever": false
+    },
+    {
+      "id": "24316570",
+      "title": "Twitch Drop Now Live! Get the Cuddly Seafoam Grrgle Housing Decor Item",
+      "summary": "Watch 4 hours of any eligible World of Warcraft stream on Twitch.tv from December 1 at 10:00 am PST until December 29 at 10:00 am PST to claim the Cuddly Seafoam Grrgle Housing decor item.",
+      "url": "https://worldofwarcraft.blizzard.com/en-us/news/24316570",
+      "publishedAt": "2026-12-01T18:00:00.000Z",
+      "header": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/f2/F2Z6ZAJUDEHH1795044165838.png",
+      "thumb": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/vf/VFA3W0S46E971795044138046.png",
+      "forever": false
+    },
+    {
+      "id": "24315285",
+      "title": "World of Warcraft: Midnight \"Eclipse” Overview",
+      "summary": "The ultimate showdown with Xal’atath draws near as Light and Void clash deep within the Worldcore in an eclipse like no other. Experience the final chapter of Midnight, venture into a new zone, brave a new raid, claim a legendary new weapon, and more.",
+      "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315285",
+      "publishedAt": "2026-12-01T17:00:00.000Z",
+      "header": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/m2/M2UVW244LLC51796072522781.png",
+      "thumb": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/fx/FX618VXVJV1Z1796072505829.png",
+      "forever": false
+    },
     {
       "id": "24315646",
       "title": "Get More from World of Warcraft with the WoW Celebration Pass",
@@ -14,26 +44,6 @@
       "forever": false
     },
     {
-      "id": "24316570",
-      "title": "Twitch Drop: Get the Cuddly Seafoam Grrgle Housing Decor Item December 1!",
-      "summary": "Watch 4 hours of any eligible World of Warcraft stream on Twitch.tv from December 1 at 10:00 am PST until December 29 at 10:00 am PST to claim the Cuddly Seafoam Grrgle Housing decor item.",
-      "url": "https://worldofwarcraft.blizzard.com/en-us/news/24316570",
-      "publishedAt": "2026-11-25T17:59:00.000Z",
-      "header": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/f2/F2Z6ZAJUDEHH1795044165838.png",
-      "thumb": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/vf/VFA3W0S46E971795044138046.png",
-      "forever": false
-    },
-    {
-      "id": "24316569",
-      "title": "Talebound’s Twisted Tales Arrive December 1",
-      "summary": "Step into the macabre world of Talebound, where you become part of the dark chronicles of a mysterious Storyteller, chillingly brought to life.",
-      "url": "https://worldofwarcraft.blizzard.com/en-us/news/24316569",
-      "publishedAt": "2026-11-17T17:59:00.000Z",
-      "header": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/8u/8UFMC8UHQKJV1794498536521.jpg",
-      "thumb": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/to/TO8OYB26UI991794498514303.jpg",
-      "forever": false
-    },
-    {
       "id": "24315820",
       "title": "World of Warcraft: Forever Now Live!",
       "summary": "Begin your first adventure or return to a new and reimagined Azeroth in World of Warcraft: Forever, now live worldwide. Adventure to level 60 across the original continents, discover new stories, and meet fellow adventurers in a permanent home alongside modern and Classic WoW where community comes first and the journey matters as much as the destination.",
@@ -42,16 +52,6 @@
       "header": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/bx/BXPRPCQR5J551793833689036.png",
       "thumb": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/ex/EXQZ05ZDZ6JV1793833668975.png",
       "forever": true
-    },
-    {
-      "id": "24310658",
-      "title": "Unlock a Year of World of Warcraft® ",
-      "summary": "Claim a 12-Month Subscription and get bonus in-game cosmetic items, including several for use in World of Warcraft: Forever!",
-      "url": "https://worldofwarcraft.blizzard.com/en-us/news/24310658",
-      "publishedAt": "2026-10-15T20:12:00.000Z",
-      "header": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/zk/ZKIRFN1ZM38U1794270453215.png",
-      "thumb": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/qk/QK1EGAYIEFLT1794270430411.png",
-      "forever": false
     },
     {
       "id": "24301508",
