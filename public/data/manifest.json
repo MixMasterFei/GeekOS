@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-08T01:56:41.977Z",
+  "checkedAt": "2026-12-08T18:17:12.421Z",
   "launchUtc": "2026-11-04T23:00:00Z",
   "news": [
     {
@@ -34,16 +34,6 @@
       "forever": false
     },
     {
-      "id": "24315646",
-      "title": "Get More from World of Warcraft with the WoW Celebration Pass",
-      "summary": "As a thank you for the incredible launch of WoW Forever, we’re offering a limited time discount for a full year of game time. Players can purchase the WoW Celebration Pass and open the portal to adventure in every version of the game, including the newly released World of Warcraft: Forever.",
-      "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315646",
-      "publishedAt": "2026-11-25T18:00:00.000Z",
-      "header": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/nn/NNJZQKWB11RB1795218977265.png",
-      "thumb": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/rw/RWEUM9PWM01W1795218952407.png",
-      "forever": false
-    },
-    {
       "id": "24315820",
       "title": "World of Warcraft: Forever Now Live!",
       "summary": "Begin your first adventure or return to a new and reimagined Azeroth in World of Warcraft: Forever, now live worldwide. Adventure to level 60 across the original continents, discover new stories, and meet fellow adventurers in a permanent home alongside modern and Classic WoW where community comes first and the journey matters as much as the destination.",
@@ -52,6 +42,16 @@
       "header": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/bx/BXPRPCQR5J551793833689036.png",
       "thumb": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/ex/EXQZ05ZDZ6JV1793833668975.png",
       "forever": true
+    },
+    {
+      "id": "24310658",
+      "title": "Unlock a Year of World of Warcraft® ",
+      "summary": "Claim a 12-Month Subscription and get bonus in-game cosmetic items, including several for use in World of Warcraft: Forever!",
+      "url": "https://worldofwarcraft.blizzard.com/en-us/news/24310658",
+      "publishedAt": "2026-10-15T20:12:00.000Z",
+      "header": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/zk/ZKIRFN1ZM38U1794270453215.png",
+      "thumb": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/qk/QK1EGAYIEFLT1794270430411.png",
+      "forever": false
     },
     {
       "id": "24301508",
