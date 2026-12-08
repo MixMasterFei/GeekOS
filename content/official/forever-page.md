@@ -1,6 +1,6 @@
 # World of Warcraft: Forever — official page
 Source: https://worldofwarcraft.blizzard.com/en-us/forever
-Fetched: 2026-12-07T08:01:28.031Z
+Fetched: 2026-12-08T01:56:41.980Z
 
 Take your first steps in an untamed frontier shaped by warring factions and rich with untold perils and unseen mystery.
 
@@ -104,25 +104,25 @@ Warcraft III Reforged: Forsaken Kingdom⁶
 
 Forsaken & Human Figurine Decor⁵
 
-WoW: Forever Hotfixes - December 4, 2026
+WoW: Forever Hotfixes - December 7, 2026
 
 Here you will find a list of hotfixes that address various issues related to World of Warcraft: Forever.
 
-Get More from World of Warcraft with the WoW Celebration Pass
+World of Warcraft: Forever Raids Go Live December 9
 
-As a thank you for the incredible launch of WoW Forever, we’re offering a limited time discount for a full year of game time. Players can purchase the WoW Celebration Pass and open the portal to adventure in every version of the game, including the newly released World of Warcraft: Forever.
+Barrow Deeps, Hyjal Summit, and Onyxia’s Lair unlock in World of Warcraft: Forever on December 9 at 3:00 pm PST globally. Learn where to find each level 60 raid, how many players you’ll need, and how to earn the Drakefire Amulet required to enter Onyxia’s Lair.
+
+Watch the WoW: Forever Podcast – Get Ready for Raiding
+
+Join WoW: Forever Podcast host Countdown To Classic and special guest Joardee as they dive into raiding with Lead Encounter Designer Michael Nuthals, Senior Game Designer Jay Hartman, and Senior Game Designer Rowan Ryder as they call for a Ready Check on the raids ahead.
+
+Watch the WoW: Forever Short Story, “The Road to Eternity”
+
+Join Wild King Blackthorne for a special reading of our latest short story. Uncover the true cost of power—and what it takes to become the Wild King.
 
 World of Warcraft: Forever Now Live!
 
 Begin your first adventure or return to a new and reimagined Azeroth in World of Warcraft: Forever, now live worldwide. Adventure to level 60 across the original continents, discover new stories, and meet fellow adventurers in a permanent home alongside modern and Classic WoW where community comes first and the journey matters as much as the destination.
-
-Return to Azeroth in World of Warcraft: Forever
-
-Welcome back to Azeroth. Whether it has been a few years, or many— familiar roads, old friends, and new adventures are waiting for you in World of Warcraft: Forever. To help you get your feet on the ground and begin your adventures in Azeroth once more, we’ve put together some information you may need to return to your hero’s journey.
-
-New Player’s Starter Guide: Welcome to World of Warcraft: Forever
-
-World of Warcraft: Forever invites players into a reimagined original Azeroth where exploration, community, and the journey itself take center stage. Begin at level one, shape a character of your own, and learn the essentials for finding your place in a world designed to unfold for years to come.
 
 Unlock a Year of World of Warcraft and Get Bonus Treasures
 
