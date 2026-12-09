@@ -1,6 +1,6 @@
 # World of Warcraft: Forever — official page
 Source: https://worldofwarcraft.blizzard.com/en-us/forever
-Fetched: 2026-12-08T18:17:12.424Z
+Fetched: 2026-12-09T11:14:10.814Z
 
 Take your first steps in an untamed frontier shaped by warring factions and rich with untold perils and unseen mystery.
 
@@ -104,7 +104,7 @@ Warcraft III Reforged: Forsaken Kingdom⁶
 
 Forsaken & Human Figurine Decor⁵
 
-WoW: Forever Hotfixes - December 7, 2026
+WoW: Forever Hotfixes - December 8, 2026
 
 Here you will find a list of hotfixes that address various issues related to World of Warcraft: Forever.
 
@@ -127,6 +127,82 @@ Begin your first adventure or return to a new and reimagined Azeroth in World of
 Unlock a Year of World of Warcraft and Get Bonus Treasures
 
 Claim a 12-Month Subscription and get bonus in-game cosmetic items, including several for use in World of Warcraft: Forever!
+
+“The Road to Eternity” | World of Warcraft: Forever
+
+The Flow of Combat | World of Warcraft: Forever
+
+Get Ready for Raiding ft. @Joardee | Episode 9 - The WoW: Forever Podcast
+
+Forever’s First Raids | World of Warcraft: Forever
+
+Eclipse Tier Sets | World of Warcraft
+
+Launch Overview | World of Warcraft: Forever
+
+Forever 101: Getting Started in Azeroth | World of Warcraft: Forever
+
+Class Utility For Groups | World of Warcraft: Forever
+
+“Al’Aketh Rising” Motion Comic | World of Warcraft: Forever
+
+Catching Up On Classes | Episode 8 - The WoW: Forever Podcast
+
+Honor Rewards & Battlegrounds | World of Warcraft: Forever
+
+“Cost of Honor” | World of Warcraft: Forever
+
+World of Warcraft: Forever | New Horizons | Cinematic Trailer
+
+Turbo Nerds Lore-ing Out | Episode 7 - The WoW: Forever Podcast
+
+One Hour of Rain | World of Warcraft: Forever
+
+World of Warcraft: Forever | Planet Azeroth EP. 3 (ft. Bill Bailey)
+
+Rulesets | World of Warcraft: Forever
+
+Forging Forever | World of Warcraft: Forever
+
+World of Warcraft: Forever | Gameplay Trailer
+
+World of Warcraft: Forever | Planet Azeroth EP. 2 (ft. Bill Bailey)
+
+All About Tech ft. ‪@Shobek‬ | Episode 6 - The WoW: Forever Podcast
+
+World of Warcraft: Forever | Planet Azeroth EP. 1 (ft. Bill Bailey)
+
+WARPATH | World of Warcraft: Forever AMV Launch Trailer
+
+Your Leveling Journey Past 30 | World of Warcraft: Forever
+
+“Unbowed” Forsaken Short Story | World of Warcraft: Forever
+
+End of Beta Special | Episode 5 - The WoW: Forever Podcast
+
+The PvP Episode ft. ‪@TipsOutBaby‬ & ‪@Savixirl‬ | Episode 4 - The WoW: Forever Podcast
+
+Launch Dungeons | World of Warcraft: Forever
+
+World of Warcraft: Forever (Original Soundtrack)
+
+World of Warcraft: Forever - Your Adventure Begins
+
+Dive into Dungeons with Devs ft. ‪@hammerdancegaming‬ | Episode 3 - The WoW: Forever Podcast
+
+Class Highlights - Part 3: Druid, Warlock, Priest | World of Warcraft: Forever
+
+Class Highlights - Part 2: Hunter, Mage, Paladin | World of Warcraft: Forever
+
+Class Highlights - Part 1: Warrior, Shaman, Rogue | World of Warcraft: Forever
+
+Skyborne Lore & Abilities | World of Warcraft: Forever
+
+WoW: Forever Podcast Ep.2, Speed Running Classes
+
+Watch the World of Warcraft: Forever Podcast, Ep. 1
+
+New Race & Class Combos | World of Warcraft: Forever
 
 [WoW Armory] No Data Fallback String
 

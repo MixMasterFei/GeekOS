@@ -1,8 +1,28 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-08T18:17:12.421Z",
+  "checkedAt": "2026-12-09T11:14:10.811Z",
   "launchUtc": "2026-11-04T23:00:00Z",
   "news": [
+    {
+      "id": "24319209",
+      "title": "Get the World of Warcraft® Celebration Bundle",
+      "summary": "Pack your bags for Battle.net’s 30th Anniversary! Get seven in-game items to outfit your adventures across Azeroth, then take a Timewalking trek through your Battle.net history to earn a cute, cuddly housing décor item!",
+      "url": "https://worldofwarcraft.blizzard.com/en-us/news/24319209",
+      "publishedAt": "2026-12-08T19:11:00.000Z",
+      "header": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/5o/5O5BVYR9NOWS1796414306913.png",
+      "thumb": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/7x/7XN45SCFE5331796414288646.png",
+      "forever": false
+    },
+    {
+      "id": "24316737",
+      "title": "Take up Astalor’s Challenge in Midnight Season 3 Delves",
+      "summary": "Astalor has taken notice of adventurers seeking challenges beyond what Delves currently offer, and he has just the thing to put their mettle to the test. Step into Midnight Season 3 Delves on the Public Test Realm (PTR) and take up his challenge.",
+      "url": "https://worldofwarcraft.blizzard.com/en-us/news/24316737",
+      "publishedAt": "2026-12-08T18:00:00.000Z",
+      "header": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/d4/D4PPB61BQ4RA1796430842648.png",
+      "thumb": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/vf/VF1OZALVY0GA1796430824028.png",
+      "forever": false
+    },
     {
       "id": "24317679",
       "title": "Midnight: Echoes of the Worldcore is Now Live",
@@ -14,16 +34,6 @@
       "forever": false
     },
     {
-      "id": "24316570",
-      "title": "Twitch Drop Now Live! Get the Cuddly Seafoam Grrgle Housing Decor Item",
-      "summary": "Watch 4 hours of any eligible World of Warcraft stream on Twitch.tv from December 1 at 10:00 am PST until December 29 at 10:00 am PST to claim the Cuddly Seafoam Grrgle Housing decor item.",
-      "url": "https://worldofwarcraft.blizzard.com/en-us/news/24316570",
-      "publishedAt": "2026-12-01T18:00:00.000Z",
-      "header": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/f2/F2Z6ZAJUDEHH1795044165838.png",
-      "thumb": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/vf/VFA3W0S46E971795044138046.png",
-      "forever": false
-    },
-    {
       "id": "24315285",
       "title": "World of Warcraft: Midnight \"Eclipse” Overview",
       "summary": "The ultimate showdown with Xal’atath draws near as Light and Void clash deep within the Worldcore in an eclipse like no other. Experience the final chapter of Midnight, venture into a new zone, brave a new raid, claim a legendary new weapon, and more.",
@@ -32,16 +42,6 @@
       "header": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/m2/M2UVW244LLC51796072522781.png",
       "thumb": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/fx/FX618VXVJV1Z1796072505829.png",
       "forever": false
-    },
-    {
-      "id": "24315820",
-      "title": "World of Warcraft: Forever Now Live!",
-      "summary": "Begin your first adventure or return to a new and reimagined Azeroth in World of Warcraft: Forever, now live worldwide. Adventure to level 60 across the original continents, discover new stories, and meet fellow adventurers in a permanent home alongside modern and Classic WoW where community comes first and the journey matters as much as the destination.",
-      "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315820",
-      "publishedAt": "2026-11-04T23:00:00.000Z",
-      "header": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/bx/BXPRPCQR5J551793833689036.png",
-      "thumb": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/ex/EXQZ05ZDZ6JV1793833668975.png",
-      "forever": true
     },
     {
       "id": "24310658",
