@@ -1,12 +1,20 @@
 # World of Warcraft: Forever — official page
 Source: https://worldofwarcraft.blizzard.com/en-us/forever
-Fetched: 2026-12-09T11:14:10.814Z
+Fetched: 2026-12-10T02:57:19.222Z
 
 Take your first steps in an untamed frontier shaped by warring factions and rich with untold perils and unseen mystery.
 
 Included with an Active WoW Subscription
 
 Azeroth, an untamed frontier begging to be explored. Step into World of Warcraft: Forever and quest through an iconic world reimagined with new and expanded zones, new gameplay enhancements, upgraded graphics, and more.
+
+[WoW][Forever] Free Trial - Heading
+
+Start a Free Trial today to see the wonder of WoW: Forever
+
+[WoW][Forever] Free Trial - Disclaimer
+
+[WoW][Forever] Free Trial - CTA
 
 WoW: Forever is an invitation to take your first steps in a legendary world of untamed frontiers, warring factions, untold perils, and unseen mysteries. Experience an Azeroth that grows from the roots of WoW’s first age, continually evolving through regular content patches and updates that promise never-ending adventure.
 
@@ -104,13 +112,13 @@ Warcraft III Reforged: Forsaken Kingdom⁶
 
 Forsaken & Human Figurine Decor⁵
 
-WoW: Forever Hotfixes - December 8, 2026
+WoW: Forever Hotfixes - December 9, 2026
 
 Here you will find a list of hotfixes that address various issues related to World of Warcraft: Forever.
 
-World of Warcraft: Forever Raids Go Live December 9
+World of Warcraft: Forever Raids Now Live!
 
-Barrow Deeps, Hyjal Summit, and Onyxia’s Lair unlock in World of Warcraft: Forever on December 9 at 3:00 pm PST globally. Learn where to find each level 60 raid, how many players you’ll need, and how to earn the Drakefire Amulet required to enter Onyxia’s Lair.
+Barrow Deeps, Hyjal Summit, and Onyxia’s Lair are now available. Learn where to find each level 60 raid, how many players you’ll need, and how to earn the Drakefire Amulet required to enter Onyxia’s Lair.
 
 Watch the WoW: Forever Podcast – Get Ready for Raiding
 

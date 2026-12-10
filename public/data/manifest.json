@@ -1,8 +1,18 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-09T11:14:10.811Z",
+  "checkedAt": "2026-12-10T02:57:19.219Z",
   "launchUtc": "2026-11-04T23:00:00Z",
   "news": [
+    {
+      "id": "24320506",
+      "title": "World of Warcraft: Forever Raids Now Live!",
+      "summary": "Barrow Deeps, Hyjal Summit, and Onyxia’s Lair are now available. Learn where to find each level 60 raid, how many players you’ll need, and how to earn the Drakefire Amulet required to enter Onyxia’s Lair.",
+      "url": "https://worldofwarcraft.blizzard.com/en-us/news/24320506",
+      "publishedAt": "2026-12-09T23:00:00.000Z",
+      "header": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/27/27F9X3F2C3E11792099077345.png",
+      "thumb": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/i8/I8PRYL2YKVSR1792099058746.png",
+      "forever": true
+    },
     {
       "id": "24319209",
       "title": "Get the World of Warcraft® Celebration Bundle",
@@ -21,16 +31,6 @@
       "publishedAt": "2026-12-08T18:00:00.000Z",
       "header": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/d4/D4PPB61BQ4RA1796430842648.png",
       "thumb": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/vf/VF1OZALVY0GA1796430824028.png",
-      "forever": false
-    },
-    {
-      "id": "24317679",
-      "title": "Midnight: Echoes of the Worldcore is Now Live",
-      "summary": "Azeroth’s history is waiting beneath the Coreway. Return to Dornogal, face the Storyteller’s macabre tales in Talebound, and join Li Li Stormstout for a Lorewalk through the stories that shaped Azeroth.",
-      "url": "https://worldofwarcraft.blizzard.com/en-us/news/24317679",
-      "publishedAt": "2026-12-03T17:26:00.000Z",
-      "header": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/19/19VD24MDMIFP1796162493041.png",
-      "thumb": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/6q/6Q9UQ4KY8SEV1796162463361.png",
       "forever": false
     },
     {
