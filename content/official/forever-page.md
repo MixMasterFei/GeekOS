@@ -1,6 +1,6 @@
 # World of Warcraft: Forever — official page
 Source: https://worldofwarcraft.blizzard.com/en-us/forever
-Fetched: 2026-12-10T02:57:19.222Z
+Fetched: 2026-12-10T22:34:32.843Z
 
 Take your first steps in an untamed frontier shaped by warring factions and rich with untold perils and unseen mystery.
 
@@ -120,9 +120,9 @@ World of Warcraft: Forever Raids Now Live!
 
 Barrow Deeps, Hyjal Summit, and Onyxia’s Lair are now available. Learn where to find each level 60 raid, how many players you’ll need, and how to earn the Drakefire Amulet required to enter Onyxia’s Lair.
 
-Watch the WoW: Forever Podcast – Get Ready for Raiding
+Watch the WoW: Forever Podcast – Design Philosophy and More
 
-Join WoW: Forever Podcast host Countdown To Classic and special guest Joardee as they dive into raiding with Lead Encounter Designer Michael Nuthals, Senior Game Designer Jay Hartman, and Senior Game Designer Rowan Ryder as they call for a Ready Check on the raids ahead.
+Join WoW: Forever Podcast host Countdown To Classic along with Senior Game Designer Josh Greenfield, Lead Software Engineer Nora Mills, and Principal Game Designer Kris Zierhut as they tap into design philosophy and more.
 
 Watch the WoW: Forever Short Story, “The Road to Eternity”
 
@@ -136,15 +136,23 @@ Unlock a Year of World of Warcraft and Get Bonus Treasures
 
 Claim a 12-Month Subscription and get bonus in-game cosmetic items, including several for use in World of Warcraft: Forever!
 
-“The Road to Eternity” | World of Warcraft: Forever
+World of Warcraft: Forever | New Horizons | Cinematic Trailer
 
-The Flow of Combat | World of Warcraft: Forever
+Design Philosophy | Episode 10 - The WoW: Forever Podcast
 
 Get Ready for Raiding ft. @Joardee | Episode 9 - The WoW: Forever Podcast
 
 Forever’s First Raids | World of Warcraft: Forever
 
-Eclipse Tier Sets | World of Warcraft
+The Flow of Combat | World of Warcraft: Forever
+
+“The Road to Eternity” | World of Warcraft: Forever
+
+“Al’Aketh Rising” Motion Comic | World of Warcraft: Forever
+
+“Cost of Honor” | World of Warcraft: Forever
+
+WARPATH | World of Warcraft: Forever AMV Launch Trailer
 
 Launch Overview | World of Warcraft: Forever
 
@@ -152,19 +160,17 @@ Forever 101: Getting Started in Azeroth | World of Warcraft: Forever
 
 Class Utility For Groups | World of Warcraft: Forever
 
-“Al’Aketh Rising” Motion Comic | World of Warcraft: Forever
-
 Catching Up On Classes | Episode 8 - The WoW: Forever Podcast
 
 Honor Rewards & Battlegrounds | World of Warcraft: Forever
 
-“Cost of Honor” | World of Warcraft: Forever
-
-World of Warcraft: Forever | New Horizons | Cinematic Trailer
-
 Turbo Nerds Lore-ing Out | Episode 7 - The WoW: Forever Podcast
 
 One Hour of Rain | World of Warcraft: Forever
+
+World of Warcraft: Forever | Planet Azeroth EP. 1 (ft. Bill Bailey)
+
+World of Warcraft: Forever | Planet Azeroth EP. 2 (ft. Bill Bailey)
 
 World of Warcraft: Forever | Planet Azeroth EP. 3 (ft. Bill Bailey)
 
@@ -174,13 +180,7 @@ Forging Forever | World of Warcraft: Forever
 
 World of Warcraft: Forever | Gameplay Trailer
 
-World of Warcraft: Forever | Planet Azeroth EP. 2 (ft. Bill Bailey)
-
 All About Tech ft. ‪@Shobek‬ | Episode 6 - The WoW: Forever Podcast
-
-World of Warcraft: Forever | Planet Azeroth EP. 1 (ft. Bill Bailey)
-
-WARPATH | World of Warcraft: Forever AMV Launch Trailer
 
 Your Leveling Journey Past 30 | World of Warcraft: Forever
 
