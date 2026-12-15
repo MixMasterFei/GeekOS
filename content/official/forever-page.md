@@ -1,6 +1,6 @@
 # World of Warcraft: Forever — official page
 Source: https://worldofwarcraft.blizzard.com/en-us/forever
-Fetched: 2026-12-14T13:57:58.767Z
+Fetched: 2026-12-15T13:52:42.693Z
 
 Take your first steps in an untamed frontier shaped by warring factions and rich with untold perils and unseen mystery.
 
@@ -112,7 +112,7 @@ Warcraft III Reforged: Forsaken Kingdom⁶
 
 Forsaken & Human Figurine Decor⁵
 
-WoW: Forever Hotfixes - December 11, 2026
+WoW: Forever Hotfixes - December 14, 2026
 
 Here you will find a list of hotfixes that address various issues related to World of Warcraft: Forever.
 
