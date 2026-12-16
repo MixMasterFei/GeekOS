@@ -1,6 +1,6 @@
 # World of Warcraft: Forever — official page
 Source: https://worldofwarcraft.blizzard.com/en-us/forever
-Fetched: 2026-12-16T08:29:51.289Z
+Fetched: 2026-12-16T21:00:48.924Z
 
 Take your first steps in an untamed frontier shaped by warring factions and rich with untold perils and unseen mystery.
 
@@ -116,6 +116,10 @@ WoW: Forever Hotfixes - December 15, 2026
 
 Here you will find a list of hotfixes that address various issues related to World of Warcraft: Forever.
 
+The World of Warcraft: Forever Hardcore Ruleset Goes Live February 4
+
+Face Azeroth’s dangers in WoW: Forever’s Hardcore Ruleset, where only those who dare will see just how far they can go. You have one life to live, and the Spirit Healers won’t send you back out into the world of the living when you die. Every step carries risk, and death is permanent, but once you’ve been bested by the environment (or even other players), you’ll need to dust yourself off and create a new character to try again. Your next challenge begins at 3:00 pm PST globally on February 4!
+
 World of Warcraft: Forever Raids Now Live!
 
 Barrow Deeps, Hyjal Summit, and Onyxia’s Lair are now available. Learn where to find each level 60 raid, how many players you’ll need, and how to earn the Drakefire Amulet required to enter Onyxia’s Lair.
@@ -127,10 +131,6 @@ Join WoW: Forever Podcast host Countdown To Classic along with Senior Game Desig
 Watch the WoW: Forever Short Story, “The Road to Eternity”
 
 Join Wild King Blackthorne for a special reading of our latest short story. Uncover the true cost of power—and what it takes to become the Wild King.
-
-World of Warcraft: Forever Now Live!
-
-Begin your first adventure or return to a new and reimagined Azeroth in World of Warcraft: Forever, now live worldwide. Adventure to level 60 across the original continents, discover new stories, and meet fellow adventurers in a permanent home alongside modern and Classic WoW where community comes first and the journey matters as much as the destination.
 
 Unlock a Year of World of Warcraft and Get Bonus Treasures
 
