@@ -1,8 +1,18 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-17T12:57:42.556Z",
+  "checkedAt": "2026-12-17T22:01:02.164Z",
   "launchUtc": "2026-11-04T23:00:00Z",
   "news": [
+    {
+      "id": "24315651",
+      "title": "Complete Your WoW: Midnight Season 2 Tasks",
+      "summary": "With Season 3 just around the corner, now’s a great time to catch up on any Feats of Strength, achievements, or rewards you may have missed before Season 2 ends. Gather your allies and make one last push to claim your rewards before they’re gone.",
+      "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315651",
+      "publishedAt": "2026-12-17T18:00:00.000Z",
+      "header": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/du/DUQ21U8OMQ6U1797382924672.png",
+      "thumb": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/yu/YUM5RIJ2ZLAN1797382889504.png",
+      "forever": false
+    },
     {
       "id": "24319210",
       "title": "The World of Warcraft: Forever Hardcore Ruleset Goes Live February 4",
@@ -31,16 +41,6 @@
       "publishedAt": "2026-12-08T19:11:00.000Z",
       "header": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/5o/5O5BVYR9NOWS1796414306913.png",
       "thumb": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/7x/7XN45SCFE5331796414288646.png",
-      "forever": false
-    },
-    {
-      "id": "24315285",
-      "title": "World of Warcraft: Midnight \"Eclipse” Overview",
-      "summary": "The ultimate showdown with Xal’atath draws near as Light and Void clash deep within the Worldcore in an eclipse like no other. Experience the final chapter of Midnight, venture into a new zone, brave a new raid, claim a legendary new weapon, and more.",
-      "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315285",
-      "publishedAt": "2026-12-01T17:00:00.000Z",
-      "header": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/m2/M2UVW244LLC51796072522781.png",
-      "thumb": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/fx/FX618VXVJV1Z1796072505829.png",
       "forever": false
     },
     {
