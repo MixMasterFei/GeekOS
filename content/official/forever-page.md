@@ -1,6 +1,6 @@
 # World of Warcraft: Forever — official page
 Source: https://worldofwarcraft.blizzard.com/en-us/forever
-Fetched: 2026-12-16T21:00:48.924Z
+Fetched: 2026-12-17T05:47:28.400Z
 
 Take your first steps in an untamed frontier shaped by warring factions and rich with untold perils and unseen mystery.
 
@@ -112,13 +112,13 @@ Warcraft III Reforged: Forsaken Kingdom⁶
 
 Forsaken & Human Figurine Decor⁵
 
-WoW: Forever Hotfixes - December 15, 2026
+WoW: Forever Hotfixes - December 16, 2026
 
 Here you will find a list of hotfixes that address various issues related to World of Warcraft: Forever.
 
 The World of Warcraft: Forever Hardcore Ruleset Goes Live February 4
 
-Face Azeroth’s dangers in WoW: Forever’s Hardcore Ruleset, where only those who dare will see just how far they can go. You have one life to live, and the Spirit Healers won’t send you back out into the world of the living when you die. Every step carries risk, and death is permanent, but once you’ve been bested by the environment (or even other players), you’ll need to dust yourself off and create a new character to try again. Your next challenge begins at 3:00 pm PST globally on February 4!
+Face Azeroth’s dangers in WoW: Forever’s Hardcore Ruleset, where only those who dare will see just how far they can go. You have one life to live, and the Spirit Healers won’t send you back out into the world of the living when you die. Every step carries risk, and death is permanent, but once you’ve been bested by the environment (or even other players), you’ll need to dust yourself off and create a new character to try again. Your next challenge begins at 3:00 pm PST on February 4!
 
 World of Warcraft: Forever Raids Now Live!
 
