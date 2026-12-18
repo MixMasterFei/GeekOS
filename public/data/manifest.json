@@ -78,6 +78,13 @@
       "title": "World of Warcraft Live Q&A",
       "kind": "info",
       "desc": "Live Q&A with the WoW development team on BlizzCon 2026 reveals, 10:00 a.m. PDT on the official Warcraft Twitch and YouTube channels."
+    },
+    {
+      "id": "raids-live",
+      "date": "2026-12-09",
+      "title": "Raids now live: Barrow Deeps, Hyjal Summit, Onyxia's Lair",
+      "kind": "raid",
+      "desc": "All three level-60 raids opened the same day. Barrow Deeps (10-player, 8 bosses), Hyjal Summit (20-player, 13 bosses), and Onyxia's Lair (40-player, Drakefire Amulet required)."
     }
   ],
   "notice": null
