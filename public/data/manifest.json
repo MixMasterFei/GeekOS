@@ -78,6 +78,13 @@
       "title": "World of Warcraft Live Q&A",
       "kind": "info",
       "desc": "Live Q&A with the WoW development team on BlizzCon 2026 reveals, 10:00 a.m. PDT on the official Warcraft Twitch and YouTube channels."
+    },
+    {
+      "id": "raids-live",
+      "date": "2026-12-09",
+      "title": "Forever raids go live",
+      "kind": "raid",
+      "desc": "Barrow Deeps, Hyjal Summit, and Onyxia's Lair open to level 60 groups."
     }
   ],
   "notice": null

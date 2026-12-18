@@ -42,10 +42,12 @@ export const CODEX: CodexSection[] = [
     ],
   },
   {
-    id: 'raids', title: 'Raids & Battlegrounds', icon: 'guild', blurb: 'Two new raids at launch cadence, one new battleground.',
+    id: 'raids', title: 'Raids & Battlegrounds', icon: 'guild', blurb: 'Three raids live at launch cadence, one new battleground.',
     entries: [
-      { id: 'summit', image: '/art/hyjal-summit.jpg', name: 'Hyjal Summit', sub: '20-player raid · Tier sets · Legendary reward', text: 'The first new raid, at the top of Mount Hyjal. 20-player encounters, tier sets, and a legendary reward whose details are still pending. The first raid unlock is scheduled for December 9.' },
-      { id: 'barrow', image: '/art/alcaz-hall.jpg', name: 'Barrow Deeps', sub: '10-player max-level challenge', text: 'A tighter, harder 10-player raid for level 60 groups beneath the roots of Hyjal.' },
+      { id: 'summit', image: '/art/hyjal-summit.jpg', name: 'Hyjal Summit', sub: '20-player raid · Live Dec 9 · 13 bosses', text: "At the peak of Mount Hyjal near the World Tree Nordrassil, this 20-player raid opens with a battle against an ancient guardian, then lets groups choose their own route across the mountain through thirteen bosses in all. Live since December 9, with tier sets and a legendary reward." },
+      { id: 'barrow', image: '/art/alcaz-hall.jpg', name: 'Barrow Deeps', sub: '10-player raid · Live Dec 9 · 8 bosses', text: 'A tighter, harder 10-player raid hidden beneath Kalimdor, with entrances through Mount Hyjal, Winterspring, and Blackmaw Hold. Level 60 groups face eight bosses in the depths of this ancient prison. Live since December 9.' },
+      { id: 'onyxia', name: "Onyxia's Lair", sub: '40-player raid · Dustwallow Marsh · Live Dec 9', text: "The third launch raid returns adventurers to Dustwallow Marsh, where Onyxia of the Black Dragonflight, younger sister of Nefarian, guards her brood. Her three-phase fight punishes an unprepared raid with heavy fire damage, and every member of the 40-player group must carry a Drakefire Amulet, earned through a faction-specific attunement questline, to enter. Live since December 9." },
+      { id: 'resets', name: 'Weekly Raid Resets', sub: 'Same time, every region', text: "Barrow Deeps, Hyjal Summit, and Onyxia's Lair reset together each week: Tuesdays 7:00 am PST in North America and Latin America, Wednesdays 5:00 am CET in Europe, Thursdays 8:00 am KST in Korea, and Thursdays 7:00 am CST in Taiwan." },
       { id: 'darkspear', image: '/art/darkspear-zeppelin.jpg', name: 'Darkspear Islands', sub: '15 vs 15 battleground', text: 'A hybrid battleground: strategic control points meet Arathi Basin-style flag captures and defence, on the islands of the Darkspear trolls.' },
       { id: 'iconic', image: '/art/darkspear-pirates.jpg', name: 'A Revamped Iconic Raid', sub: 'Roadmap', text: 'Blizzard listed a revamped iconic raid among post-launch content, alongside Hardcore mode and expanded 1–60 questing. Which raid is not yet announced.' },
     ],
@@ -78,7 +80,7 @@ export const CODEX: CodexSection[] = [
       { id: 'epic', image: '/art/epic-comp.jpg', name: 'Skyborne Epic Pack', sub: 'Optional upgrade', text: 'Everything in Heroic, plus beta access from September 17, 30 days of Game Time, extra cosmetics, pets, tabards, and three Invite-A-Friend codes.' },
       { id: 'collection', image: '/art/collection.jpg', name: 'Warcraft Forever Collection', sub: 'Limited time · through January 11, 2027', text: 'Everything in Epic, plus Warcraft III: Reforged, the Forsaken Kingdom campaign, and Forsaken and Human figurine housing decor. Made in celebration of BlizzCon 2026.' },
       { id: 'ce', image: '/art/ce-7.jpg', name: "Collector's Edition", sub: 'Blizzard Gear Store', text: 'A 13-inch Dwarf and Bear statue, a Zephras Isle mousepad, art prints, collectible pins, a companion journal, and the Warcraft Forever Collection code. While supplies last.' },
-      { id: 'dates', image: '/art/roadmap.jpg', name: 'Key Dates', sub: 'All times Pacific', text: 'September 12: reveal. September 17: beta begins (through October 21). October 20: Invite-A-Friend codes begin arriving. October 27 – November 3: early name reservation. November 4, 3:00 PM PST: global launch. November 4–11: Invite-A-Friend access window. December 9: first raid unlock. January 11, 2027: Warcraft Forever Collection ends.' },
+      { id: 'dates', image: '/art/roadmap.jpg', name: 'Key Dates', sub: 'All times Pacific', text: 'September 12: reveal. September 17: beta begins (through October 21). October 20: Invite-A-Friend codes begin arriving. October 27 – November 3: early name reservation. November 4, 3:00 PM PST: global launch. November 4–11: Invite-A-Friend access window. December 9: Barrow Deeps, Hyjal Summit, and Onyxia\'s Lair go live. January 11, 2027: Warcraft Forever Collection ends.' },
     ],
   },
 ];
