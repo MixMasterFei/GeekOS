@@ -1,8 +1,18 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-18T21:56:12.603Z",
+  "checkedAt": "2026-12-19T05:05:18.456Z",
   "launchUtc": "2026-11-04T23:00:00Z",
   "news": [
+    {
+      "id": "24315290",
+      "title": "WoW Holiday Build-a-Bundle: Pick Your Ride, Pick Your Pals",
+      "summary": "Looking for your next trusty ride or a new companion for the road? Through January 5, mix and match mounts and pets from the in-game shop to create your own World of Warcraft Holiday Build-a-Bundle. Choose any combination of four mounts and pets from nine selected options to create a collection that’s uniquely yours, or grab your favorites individually.",
+      "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315290",
+      "publishedAt": "2026-12-18T22:47:00.000Z",
+      "header": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/tt/TTROKXU5EZK61797265151249.png",
+      "thumb": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/0m/0MF81DUONI6O1797265128321.png",
+      "forever": false
+    },
     {
       "id": "24315651",
       "title": "Complete Your WoW: Midnight Season 2 Tasks",
@@ -32,16 +42,6 @@
       "header": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/27/27F9X3F2C3E11792099077345.png",
       "thumb": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/i8/I8PRYL2YKVSR1792099058746.png",
       "forever": true
-    },
-    {
-      "id": "24319209",
-      "title": "Get the World of Warcraft® Celebration Bundle",
-      "summary": "Pack your bags for Battle.net’s 30th Anniversary! Get seven in-game items to outfit your adventures across Azeroth, then take a Timewalking trek through your Battle.net history to earn a cute, cuddly housing décor item!",
-      "url": "https://worldofwarcraft.blizzard.com/en-us/news/24319209",
-      "publishedAt": "2026-12-08T19:11:00.000Z",
-      "header": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/5o/5O5BVYR9NOWS1796414306913.png",
-      "thumb": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/7x/7XN45SCFE5331796414288646.png",
-      "forever": false
     },
     {
       "id": "24310658",
