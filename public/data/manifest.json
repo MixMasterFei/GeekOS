@@ -78,6 +78,14 @@
       "title": "World of Warcraft Live Q&A",
       "kind": "info",
       "desc": "Live Q&A with the WoW development team on BlizzCon 2026 reveals, 10:00 a.m. PDT on the official Warcraft Twitch and YouTube channels."
+    },
+    {
+      "id": "celebration-pass",
+      "date": "2026-11-25",
+      "endDate": "2026-12-07",
+      "title": "WoW Celebration Pass",
+      "kind": "info",
+      "desc": "Limited-time discount on 365 days of Game Time, covering WoW: Forever, WoW: Classic, and modern WoW. Offer valid through December 7."
     }
   ],
   "notice": null
