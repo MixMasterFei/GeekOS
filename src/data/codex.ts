@@ -42,12 +42,12 @@ export const CODEX: CodexSection[] = [
     ],
   },
   {
-    id: 'raids', title: 'Raids & Battlegrounds', icon: 'guild', blurb: 'Two new raids at launch cadence, one new battleground.',
+    id: 'raids', title: 'Raids & Battlegrounds', icon: 'guild', blurb: 'Two new raids, a returning icon, and one new battleground, all unlocking December 9.',
     entries: [
-      { id: 'summit', image: '/art/hyjal-summit.jpg', name: 'Hyjal Summit', sub: '20-player raid · Tier sets · Legendary reward', text: 'The first new raid, at the top of Mount Hyjal. 20-player encounters, tier sets, and a legendary reward whose details are still pending. The first raid unlock is scheduled for December 9.' },
+      { id: 'summit', image: '/art/hyjal-summit.jpg', name: 'Hyjal Summit', sub: '20-player raid · Tier sets · Legendary reward', text: 'The first new raid, at the top of Mount Hyjal. 20-player encounters, tier sets, and a legendary reward whose details are still pending. Hyjal Summit, Barrow Deeps, and Onyxia\'s Lair all unlock together on December 9.' },
       { id: 'barrow', image: '/art/alcaz-hall.jpg', name: 'Barrow Deeps', sub: '10-player max-level challenge', text: 'A tighter, harder 10-player raid for level 60 groups beneath the roots of Hyjal.' },
-      { id: 'darkspear', image: '/art/darkspear-zeppelin.jpg', name: 'Darkspear Islands', sub: '15 vs 15 battleground', text: 'A hybrid battleground: strategic control points meet Arathi Basin-style flag captures and defence, on the islands of the Darkspear trolls.' },
-      { id: 'iconic', image: '/art/darkspear-pirates.jpg', name: 'A Revamped Iconic Raid', sub: 'Roadmap', text: 'Blizzard listed a revamped iconic raid among post-launch content, alongside Hardcore mode and expanded 1–60 questing. Which raid is not yet announced.' },
+      { id: 'darkspear', image: '/art/darkspear-zeppelin.jpg', name: 'Darkspear Islands', sub: '15 vs 15 battleground', text: 'Off the coast of Dustwallow Marsh, the Darkspear Raiders and Theramore Expeditionary Force clash for strategic footholds and a central flag: control points meet Arathi Basin-style capture and defence.' },
+      { id: 'iconic', image: '/art/darkspear-pirates.jpg', name: "Onyxia's Lair Returns", sub: 'Launches December 9', text: "The revamped iconic raid teased for post-launch is Onyxia's Lair, opening alongside Hyjal Summit and Barrow Deeps on December 9 for level 60 groups ready to test their preparation, teamwork, and mastery of their classes." },
     ],
   },
   {
@@ -67,8 +67,10 @@ export const CODEX: CodexSection[] = [
       { id: 'transmog', image: '/art/feat-paths.jpg', name: 'Opt-in Transmog', sub: 'Quality of life', text: 'Transmogrification is available and optional. Modern and Classic visual presets let each player choose how the world looks.' },
       { id: 'models', image: '/art/dwarf-hd.jpg', name: 'HD and SD Models', sub: 'Toggle any time', text: 'Switch between original (SD) and updated (HD) character models, including NPCs, with restored Classic animations on the HD set.' },
       { id: 'gamepad', image: '/art/feat-stories.jpg', name: 'Gamepad Support', sub: 'Official', text: 'Official controller support arrives with Forever.' },
-      { id: 'hardcore', image: '/art/felwood.jpg', name: 'Hardcore', sub: 'Post-launch', text: 'Dedicated Hardcore realms are on the roadmap. One life, one story.' },
+      { id: 'hardcore', image: '/art/felwood.jpg', name: 'Hardcore', sub: 'Ruleset · Post-launch', text: 'A Hardcore ruleset is on the roadmap, becoming available sometime after launch. One life, one story.' },
       { id: 'graphics', image: '/art/feat-expanses.jpg', name: 'Rendering Upgrades', sub: 'New lighting, water, shadows', text: 'New lighting and global illumination, volumetric particles, a new water renderer, and real-time shadows, all tuned to preserve the Classic aesthetic.' },
+      { id: 'rulesets', image: '/art/feat-systems.jpg', name: 'Rulesets, Not Realms', sub: 'No more realm-selection screen', text: "Forever replaces traditional realm selection with Rulesets: Normal, PvP, Roleplay, and Roleplay PvP, each a broad player ecosystem rather than a single server. Characters also take two names that together form one unique within the region, since there's no realm left to tell duplicates apart." },
+      { id: 'preset', image: '/art/feat-journey.jpg', name: 'Experience Preset', sub: 'Classic or Enhanced, chosen at first login', text: 'Before picking a Ruleset, new logins choose an Experience Preset. Classic defaults to Standard Definition models, no quest point-of-interest blobs, one-bag off, and a Classic screen layout. Enhanced defaults to HD models, quest blobs on, one-bag on, and a centralized UI. Every setting can be changed later.' },
     ],
   },
   {
