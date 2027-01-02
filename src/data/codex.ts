@@ -42,10 +42,11 @@ export const CODEX: CodexSection[] = [
     ],
   },
   {
-    id: 'raids', title: 'Raids & Battlegrounds', icon: 'guild', blurb: 'Two new raids at launch cadence, one new battleground.',
+    id: 'raids', title: 'Raids & Battlegrounds', icon: 'guild', blurb: 'Three raids now live, one new battleground.',
     entries: [
-      { id: 'summit', image: '/art/hyjal-summit.jpg', name: 'Hyjal Summit', sub: '20-player raid · Tier sets · Legendary reward', text: 'The first new raid, at the top of Mount Hyjal. 20-player encounters, tier sets, and a legendary reward whose details are still pending. The first raid unlock is scheduled for December 9.' },
-      { id: 'barrow', image: '/art/alcaz-hall.jpg', name: 'Barrow Deeps', sub: '10-player max-level challenge', text: 'A tighter, harder 10-player raid for level 60 groups beneath the roots of Hyjal.' },
+      { id: 'summit', image: '/art/hyjal-summit.jpg', name: 'Hyjal Summit', sub: '20-player raid · Tier sets · Legendary reward', text: "The first new raid, at the top of Mount Hyjal near the World Tree Nordrassil. Thirteen bosses await 20-player groups who can choose their own path up the mountain. Live since December 9; tier sets and a legendary reward are promised, with full details still pending." },
+      { id: 'barrow', image: '/art/alcaz-hall.jpg', name: 'Barrow Deeps', sub: '10-player max-level challenge', text: 'A tighter, harder 10-player raid for level 60 groups, hidden beneath Kalimdor with entrances through Mount Hyjal, Winterspring, and Blackmaw Hold. Eight bosses defend the depths. Live since December 9.' },
+      { id: 'onyxia', image: '/art/dustwallow.jpg', name: "Onyxia's Lair", sub: '40-player raid · Dustwallow Marsh', text: "Onyxia, sister to Nefarian, guards her brood beneath Dustwallow Marsh. The level 60, 40-player fight runs three phases of punishing fire damage, so raiders are advised to build fire resistance before entering. Entry requires the Drakefire Amulet, earned through a lengthy faction-specific attunement chain. Live since December 9." },
       { id: 'darkspear', image: '/art/darkspear-zeppelin.jpg', name: 'Darkspear Islands', sub: '15 vs 15 battleground', text: 'A hybrid battleground: strategic control points meet Arathi Basin-style flag captures and defence, on the islands of the Darkspear trolls.' },
       { id: 'iconic', image: '/art/darkspear-pirates.jpg', name: 'A Revamped Iconic Raid', sub: 'Roadmap', text: 'Blizzard listed a revamped iconic raid among post-launch content, alongside Hardcore mode and expanded 1–60 questing. Which raid is not yet announced.' },
     ],
