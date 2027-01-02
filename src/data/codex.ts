@@ -42,12 +42,12 @@ export const CODEX: CodexSection[] = [
     ],
   },
   {
-    id: 'raids', title: 'Raids & Battlegrounds', icon: 'guild', blurb: 'Two new raids at launch cadence, one new battleground.',
+    id: 'raids', title: 'Raids & Battlegrounds', icon: 'guild', blurb: 'Three raids unlock together at launch cadence, plus one new battleground.',
     entries: [
-      { id: 'summit', image: '/art/hyjal-summit.jpg', name: 'Hyjal Summit', sub: '20-player raid · Tier sets · Legendary reward', text: 'The first new raid, at the top of Mount Hyjal. 20-player encounters, tier sets, and a legendary reward whose details are still pending. The first raid unlock is scheduled for December 9.' },
-      { id: 'barrow', image: '/art/alcaz-hall.jpg', name: 'Barrow Deeps', sub: '10-player max-level challenge', text: 'A tighter, harder 10-player raid for level 60 groups beneath the roots of Hyjal.' },
+      { id: 'summit', image: '/art/hyjal-summit.jpg', name: 'Hyjal Summit', sub: '20-player raid · Tier sets · Legendary reward', text: 'One of three raids at the top of Mount Hyjal, unlocking December 9 alongside Barrow Deeps and Onyxia\'s Lair. 20-player encounters, tier sets, and a legendary reward whose details are still pending.' },
+      { id: 'barrow', image: '/art/alcaz-hall.jpg', name: 'Barrow Deeps', sub: '10-player max-level challenge', text: 'A tighter, harder 10-player raid for level 60 groups beneath the roots of Hyjal, unlocking December 9 alongside Hyjal Summit and Onyxia\'s Lair.' },
       { id: 'darkspear', image: '/art/darkspear-zeppelin.jpg', name: 'Darkspear Islands', sub: '15 vs 15 battleground', text: 'A hybrid battleground: strategic control points meet Arathi Basin-style flag captures and defence, on the islands of the Darkspear trolls.' },
-      { id: 'iconic', image: '/art/darkspear-pirates.jpg', name: 'A Revamped Iconic Raid', sub: 'Roadmap', text: 'Blizzard listed a revamped iconic raid among post-launch content, alongside Hardcore mode and expanded 1–60 questing. Which raid is not yet announced.' },
+      { id: 'onyxia', image: '/art/dustwallow.jpg', name: "Onyxia's Lair", sub: 'Revived raid · December 9', text: 'The black dragon\'s lair returns as the third raid unlocking December 9, alongside Barrow Deeps and Hyjal Summit. Entering for the first time requires earning the Drakefire Amulet.' },
     ],
   },
   {
@@ -60,10 +60,13 @@ export const CODEX: CodexSection[] = [
     ],
   },
   {
-    id: 'systems', title: 'Systems', icon: 'talents', blurb: 'Legacy, Camping, professions, honor, and quality of life.',
+    id: 'systems', title: 'Systems', icon: 'talents', blurb: 'Legacy, Camping, Rulesets, professions, honor, and quality of life.',
     entries: [
       { id: 'legacy', image: '/art/ui-legacy.jpg', name: 'Legacy', sub: 'Account-wide progression', text: 'Every time a character makes progress, the account earns benefits. Alt-friendly by design. GeekOS mirrors this with its own XP bar: using the OS levels you up.' },
       { id: 'camping', image: '/art/camping.jpg', name: 'Camping', sub: 'Crafted campfires outdoors', text: 'Pitch a crafted campfire in the open world, let professions contribute, and share buffs with the people around you. The Camp app in GeekOS is a focus timer built on the same idea.' },
+      { id: 'rulesets', name: 'Rulesets', sub: 'Choose your world, not a realm', text: 'Character creation opens with a Ruleset instead of a realm list. Normal lets you adventure with PvP at your own discretion; PvP keeps you at near-constant risk from the opposing faction; Roleplay and Roleplay PvP add strict naming and behaviour rules for immersive play. A Hardcore ruleset, where death carries lasting consequences, arrives sometime after launch.' },
+      { id: 'naming', name: 'A Name of Your Own', sub: 'Two-part names, no realm attached', text: 'Forever replaces the old single name tied to a realm with a two-part character name, unique within your region as a whole. The larger, realmless Azeroth gives players more room to find the name they actually want.' },
+      { id: 'presets', name: 'Experience Presets', sub: 'Classic or Enhanced, chosen at first login', text: 'Before picking a Ruleset, new logins choose an Experience Preset. Classic defaults to Standard Definition models, quest markers off, and a traditional UI; Enhanced defaults to High Definition models, quest markers on, and a modern layout. Either can be changed later in Options or at a Barbershop.' },
       { id: 'transmog', image: '/art/feat-paths.jpg', name: 'Opt-in Transmog', sub: 'Quality of life', text: 'Transmogrification is available and optional. Modern and Classic visual presets let each player choose how the world looks.' },
       { id: 'models', image: '/art/dwarf-hd.jpg', name: 'HD and SD Models', sub: 'Toggle any time', text: 'Switch between original (SD) and updated (HD) character models, including NPCs, with restored Classic animations on the HD set.' },
       { id: 'gamepad', image: '/art/feat-stories.jpg', name: 'Gamepad Support', sub: 'Official', text: 'Official controller support arrives with Forever.' },
@@ -78,7 +81,7 @@ export const CODEX: CodexSection[] = [
       { id: 'epic', image: '/art/epic-comp.jpg', name: 'Skyborne Epic Pack', sub: 'Optional upgrade', text: 'Everything in Heroic, plus beta access from September 17, 30 days of Game Time, extra cosmetics, pets, tabards, and three Invite-A-Friend codes.' },
       { id: 'collection', image: '/art/collection.jpg', name: 'Warcraft Forever Collection', sub: 'Limited time · through January 11, 2027', text: 'Everything in Epic, plus Warcraft III: Reforged, the Forsaken Kingdom campaign, and Forsaken and Human figurine housing decor. Made in celebration of BlizzCon 2026.' },
       { id: 'ce', image: '/art/ce-7.jpg', name: "Collector's Edition", sub: 'Blizzard Gear Store', text: 'A 13-inch Dwarf and Bear statue, a Zephras Isle mousepad, art prints, collectible pins, a companion journal, and the Warcraft Forever Collection code. While supplies last.' },
-      { id: 'dates', image: '/art/roadmap.jpg', name: 'Key Dates', sub: 'All times Pacific', text: 'September 12: reveal. September 17: beta begins (through October 21). October 20: Invite-A-Friend codes begin arriving. October 27 – November 3: early name reservation. November 4, 3:00 PM PST: global launch. November 4–11: Invite-A-Friend access window. December 9: first raid unlock. January 11, 2027: Warcraft Forever Collection ends.' },
+      { id: 'dates', image: '/art/roadmap.jpg', name: 'Key Dates', sub: 'All times Pacific', text: 'September 12: reveal. September 17: beta begins (through October 21). October 20: Invite-A-Friend codes begin arriving. October 27 – November 3: early name reservation. November 4, 3:00 PM PST: global launch. November 4–11: Invite-A-Friend access window. December 9, 3:00 PM PST: Barrow Deeps, Hyjal Summit, and Onyxia\'s Lair unlock (Onyxia\'s Lair needs the Drakefire Amulet). January 11, 2027: Warcraft Forever Collection ends.' },
     ],
   },
 ];
